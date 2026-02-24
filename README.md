@@ -26,6 +26,4 @@ An interactive Excel dashboard was built to help identify sales trends and key b
 - Identified high-performing products contributing to major revenue  
 - Observed sales trend variations across different time periods  
 - Enabled interactive exploration of sales data for decision-making  
-## 🔗 Project Links
-- 📂 Excel Interactive Dashboard: 
-https://drive.google.com/drive/folders/12gywFPWAkMIk_zBVmOCHyzMnfOJ5FktP?usp=sharing
+
